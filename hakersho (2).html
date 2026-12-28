@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050907">
+<title>HakerSho | Advanced Hacker Community</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--bg:#050907;--panel:#0b1410;--panel2:#0e1b14;--line:#1b3828;--green:#39ff88;--muted:#89a895;--text:#e7f4eb;--red:#ff5d70;--yellow:#eacb65}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -20%,#12351f 0,transparent 42%),var(--bg);color:var(--text);font-family:Vazirmatn, sans-serif;min-height:100vh}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.layout{display:grid;grid-template-columns:250px 1fr;min-height:100vh}.sidebar{background:#07100b;border-left:1px solid var(--line);padding:24px 16px;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:12px;padding:4px 8px 26px}.logo{width:44px;height:44px;border:1px solid #2c9c5c;border-radius:13px;display:grid;place-items:center;color:var(--green);font-size:23px;background:#0b2114;box-shadow:0 0 22px #39ff8822}.brand b{font-size:20px;letter-spacing:1px;color:var(--green)}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1px}.nav-label{font-size:10px;color:#648571;margin:18px 10px 8px}.nav button{display:flex;align-items:center;gap:12px;width:100%;padding:12px;border:1px solid transparent;background:transparent;color:#a9c1b1;border-radius:10px;text-align:right;margin:4px 0}.nav button:hover,.nav button.active{background:#102319;color:var(--green);border-color:#1d5634}.nav .ico{width:20px;text-align:center}.side-note{position:absolute;bottom:20px;left:16px;right:16px;padding:12px;border:1px solid var(--line);border-radius:12px;color:var(--muted);font-size:11px;line-height:1.9}.main{padding:26px 30px;max-width:1500px;width:100%;margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:26px}.eyebrow{color:var(--green);font-size:11px;letter-spacing:1.5px}.topbar h1{font-size:25px;margin:4px 0}.top-actions{display:flex;gap:10px;align-items:center}.status{border:1px solid #245b39;color:var(--green);padding:7px 11px;border-radius:30px;font-size:11px}.btn{border:1px solid #2a6842;background:#10291a;color:var(--green);padding:10px 15px;border-radius:9px;font-weight:600}.btn:hover{background:#163a24}.btn.secondary{border-color:var(--line);background:#0b1510;color:#b8cdbf}.btn.danger{border-color:#67303a;background:#291116;color:#ff9ba6}.btn.small{padding:6px 10px;font-size:12px}.grid{display:grid;gap:15px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:20px}.card{background:linear-gradient(145deg,#0d1912,#09110d);border:1px solid var(--line);border-radius:15px;padding:18px}.stat-top{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.stat-icon{color:var(--green);font-size:19px}.stat-num{font-size:28px;font-weight:800;margin-top:8px}.stat-foot{font-size:10px;color:#668675;margin-top:2px}.content-grid{grid-template-columns:1.4fr 1fr}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.section-head h2{font-size:16px;margin:0}.section-head p{font-size:11px;color:var(--muted);margin:4px 0 0}.panel{background:#0a130e;border:1px solid var(--line);border-radius:15px;padding:18px;margin-bottom:16px}.bars{height:170px;display:flex;align-items:end;gap:12px;padding:10px 5px 0;border-bottom:1px solid var(--line)}.bar-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:7px;height:100%;justify-content:end}.bar{width:min(28px,70%);border-radius:6px 6px 0 0;background:linear-gradient(#39ff88,#167b43);min-height:3px;opacity:.8}.bar-col small{font-size:10px;color:var(--muted)}.empty{color:#72907e;text-align:center;padding:24px;font-size:12px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:right;padding:12px 10px;border-bottom:1px solid #183021;font-size:12px}th{color:#72917e;font-weight:500}td{color:#d5e7da}.pill{display:inline-block;padding:4px 8px;border:1px solid #245b39;background:#102419;color:#83e9a9;border-radius:20px;font-size:10px}.muted{color:var(--muted)}.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}.field label{font-size:11px;color:#9eb8a7}.field input,.field select,.field textarea,.toolbar input,.toolbar select{width:100%;background:#07100b;border:1px solid #254331;border-radius:8px;padding:10px;color:var(--text);outline:none}.field input:focus,.field select:focus,.field textarea:focus,.toolbar input:focus{border-color:var(--green)}.toolbar input{max-width:280px}.toolbar select{max-width:190px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.field.full{grid-column:1/-1}.modal{position:fixed;inset:0;background:#000b;display:none;align-items:center;justify-content:center;padding:16px;z-index:10}.modal.show{display:flex}.modal-box{width:min(680px,100%);max-height:90vh;overflow:auto;background:#0a150e;border:1px solid #2c7045;border-radius:16px;padding:22px;box-shadow:0 20px 80px #000}.modal-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.modal-title h2{font-size:18px;margin:0}.close{background:transparent;color:#9bb4a2;border:0;font-size:24px}.page{display:none}.page.active{display:block}.reaction-row{display:flex;gap:7px;flex-wrap:wrap}.reaction{background:#0d1d13;border:1px solid var(--line);color:#d8e9dc;border-radius:8px;padding:7px 10px}.reaction:hover{border-color:var(--green)}.post{border:1px solid var(--line);background:#0a150e;padding:14px;border-radius:12px;margin-bottom:10px}.post h3{margin:0 0 6px;font-size:14px}.post p{font-size:12px;color:#a9c1b1;line-height:1.8}.post-meta{font-size:10px;color:#71907d;display:flex;gap:14px}.toast{position:fixed;bottom:20px;left:20px;background:#12331e;border:1px solid #39a85e;color:#bfffd3;padding:11px 16px;border-radius:10px;display:none;z-index:20;font-size:12px}.toast.show{display:block}.empty-state{border:1px dashed #294b35;padding:30px;border-radius:12px;text-align:center;color:#799582;font-size:12px}.footnote{font-size:10px;color:#688373;line-height:1.9;margin-top:14px}
+body.mode-desktop .layout{grid-template-columns:250px 1fr}
+body.mode-desktop .sidebar{height:100vh;position:sticky}
+/* Mobile mode is also a visible phone preview when opened on Windows */
+body.mode-mobile{background:#020503}
+body.mode-mobile .layout{display:block;width:min(430px,100%);min-height:100vh;margin:0 auto;background:var(--bg);border-left:1px solid #244832;border-right:1px solid #244832;box-shadow:0 0 55px #000}
+body.mode-mobile .sidebar{position:fixed;z-index:15;bottom:0;top:auto;left:50%;transform:translateX(-50%);width:min(430px,100%);height:auto;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:#07100b;border:0;border-top:1px solid #245236}
+body.mode-mobile .brand,body.mode-mobile .nav-label,body.mode-mobile .side-note{display:none}
+body.mode-mobile .nav{display:flex;justify-content:space-around;gap:3px;overflow:visible}
+body.mode-mobile .nav button{display:flex;flex:1;flex-direction:column;justify-content:center;align-items:center;gap:4px;white-space:normal;width:auto;min-width:0;margin:0;padding:7px 2px;border-radius:9px;font-size:10px;text-align:center}
+body.mode-mobile .nav .ico{font-size:18px;width:auto;line-height:1.2}
+body.mode-mobile .main{padding:16px 13px 105px}
+body.mode-mobile .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+body.mode-mobile .content-grid{grid-template-columns:1fr}
+body.mode-mobile .topbar{align-items:flex-start;flex-direction:column;gap:10px}
+body.mode-mobile .top-actions{width:100%;justify-content:space-between}
+body.mode-mobile .topbar h1{font-size:20px}
+body.mode-mobile .panel{padding:14px}
+body.mode-mobile .table-wrap table{min-width:620px}
+body.mode-mobile .modal-box{max-height:85vh}
+body.mode-mobile .toolbar input,body.mode-mobile .toolbar select{max-width:100%;flex:1 1 100%}
+body.mode-mobile .card{padding:13px}
+body.mode-mobile .stat-num{font-size:24px}
+@media(max-width:950px){.layout{grid-template-columns:1fr}.sidebar{height:auto;position:relative;padding:12px}.brand{padding-bottom:10px}.nav{display:flex;overflow:auto;gap:5px}.nav-label,.side-note{display:none}.nav button{white-space:nowrap;width:auto;padding:9px 12px}.main{padding:18px}.content-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}.topbar{align-items:flex-start;flex-direction:column}.topbar h1{font-size:21px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.main{padding:14px}.card{padding:14px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">⌘</div><div><b>HAKERSHO</b><small>ADVANCED COMMUNITY</small></div></div>
+ <div class="nav-label">WORKSPACE</div>
+ <nav class="nav">
+  <button class="active" data-page="dashboard"><span class="ico">▦</span>داشبورد</button>
+  <button data-page="members"><span class="ico">♙</span>مدیریت ممبرها</button>
+  <button data-page="posts"><span class="ico">▤</span>پست‌ها و واکنش‌ها</button>
+  <button data-page="analytics"><span class="ico">⌁</span>تحلیل بازدیدها</button>
+  <button data-page="cyber"><span class="ico">⌘</span>Cyber Operations</button>
+  <button data-page="settings"><span class="ico">⚙</span>تنظیمات و دسترسی</button>
+ </nav>
+ <div class="side-note"> <span style="color:var(--green)">●</span> رابط محلی فعال است<br>اطلاعات این نسخه در همین مرورگر ذخیره می‌شود.</div>
+</aside>
+<main class="main">
+ <header class="topbar"><div><div class="eyebrow">SECURE COMMUNITY / CONTROL CENTER</div><h1 id="pageTitle">داشبورد مدیریتی</h1></div><div class="top-actions"><span class="status">● LOCAL MODE</span><button class="btn" onclick="openMember()">＋ افزودن ممبر</button></div></header>
+ <section class="page active" id="dashboard">
+  <div class="grid stats">
+   <div class="card"><div class="stat-top"><span>کل ممبرها</span><span class="stat-icon">♙</span></div><div class="stat-num" id="statMembers">۰</div><div class="stat-foot">ثبت‌شده در این مرورگر</div></div>
+   <div class="card"><div class="stat-top"><span>کل بازدید ثبت‌شده</span><span class="stat-icon">◉</span></div><div class="stat-num" id="statViews">۰</div><div class="stat-foot">فقط رویدادهای ثبت‌شده</div></div>
+   <div class="card"><div class="stat-top"><span>پست‌ها</span><span class="stat-icon">▤</span></div><div class="stat-num" id="statPosts">۰</div><div class="stat-foot">محتوای ثبت‌شده</div></div>
+   <div class="card"><div class="stat-top"><span>واکنش‌ها</span><span class="stat-icon">⚡</span></div><div class="stat-num" id="statReactions">۰</div><div class="stat-foot">واکنش‌های ثبت‌شده</div></div>
+  </div>
+  <div class="grid content-grid">
+   <div class="panel"><div class="section-head"><div><h2>روند بازدیدها</h2><p>۷ روز اخیر · بر اساس بازدیدهای ثبت‌شده</p></div><span class="pill">REAL DATA</span></div><div class="bars" id="dashBars"></div></div>
+   <div class="panel"><div class="section-head"><div><h2>توزیع پیام‌رسان‌ها</h2><p>تعداد ممبر برای هر پیام‌رسان</p></div></div><div id="messengerSummary"></div></div>
+  </div>
+  <div class="panel"><div class="section-head"><div><h2>فعالیت‌های اخیر</h2><p>رویدادهای ثبت‌شده در همین مرورگر</p></div></div><div id="recentActivity" class="empty">هنوز فعالیتی ثبت نشده است.</div></div>
+ </section>
+ <section class="page" id="members">
+  <div class="panel"><div class="section-head"><div><h2>مدیریت اعضا</h2><p>افزودن، ویرایش، حذف و فیلتر اعضای جامعه</p></div><button class="btn" onclick="openMember()">＋ عضو جدید</button></div>
+   <div class="toolbar"><input id="memberSearch" placeholder="جست‌وجو بر اساس نام..." oninput="renderMembers()"><select id="messengerFilter" onchange="renderMembers()"><option value="">همه پیام‌رسان‌ها</option></select></div>
+   <div class="table-wrap"><table><thead><tr><th>نام کاربر</th><th>نام نمایشی</th><th>پیام‌رسان</th><th>شناسه</th><th>نقش</th><th>عضویت</th><th>عملیات</th></tr></thead><tbody id="membersBody"></tbody></table></div><div id="membersEmpty" class="empty-state" style="display:none">هنوز عضوی اضافه نشده است. از دکمه «عضو جدید» استفاده کنید.</div>
+  </div>
+ </section>
+ <section class="page" id="posts">
+  <div class="panel"><div class="section-head"><div><h2>مدیریت پست‌ها</h2><p>ثبت پست، ثبت بازدید و مدیریت واکنش‌ها</p></div><button class="btn" onclick="openPost()">＋ پست جدید</button></div><div id="postsList"></div></div>
+ </section>
+ <section class="page" id="analytics">
+  <div class="grid stats">
+   <div class="card"><div class="stat-top">بازدید امروز</div><div class="stat-num" id="todayViews">۰</div></div>
+   <div class="card"><div class="stat-top">بازدید این ماه</div><div class="stat-num" id="monthViews">۰</div></div>
+   <div class="card"><div class="stat-top">بازدیدکننده یکتا</div><div class="stat-num" id="uniqueViews">۰</div></div>
+   <div class="card"><div class="stat-top">تعداد رویدادها</div><div class="stat-num" id="eventViews">۰</div></div>
+  </div>
+  <div class="panel"><div class="section-head"><div><h2>تحلیل روزانه بازدید</h2><p>هفت روز گذشته، بدون داده نمونه یا ساختگی</p></div></div><div class="bars" id="analyticsBars"></div></div>
+  <p class="footnote">نکته حریم خصوصی: این نسخه فقط بازدیدی را ثبت می‌کند که کاربر با فشردن دکمه «ثبت بازدید آزمایشی» در پست ایجاد کند. شناسه یکتای محلی به‌صورت تصادفی در مرورگر ساخته می‌شود؛ هیچ IP یا اطلاعات شخصی ارسال نمی‌شود.</p>
+ </section>
+
+ <section class="page" id="cyber">
+  <div class="panel">
+   <div class="section-head"><div><h2>Cyber Operations</h2><p>ابزارهای ارزیابی امنیتی برای دستگاه‌ها و حساب‌هایی که مالک آن‌ها هستید یا اجازه بررسی‌شان را دارید.</p></div><span class="pill">AUTHORIZED TESTING</span></div>
+   <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px">
+    <article class="post"><div style="font-size:23px;color:var(--green)">✈</div><h3>Messenger Security Audit</h3><p>چک‌لیست امنیت Telegram، Discord، WhatsApp و سایر پیام‌رسان‌ها؛ بررسی نشست‌های فعال، تأیید دومرحله‌ای و تنظیمات حریم خصوصی.</p><button class="btn small" onclick="showAudit('messenger')">شروع بررسی امنیت</button></article>
+    <article class="post"><div style="font-size:23px;color:var(--green)">▣</div><h3>Mobile Security Check</h3><p>ارزیابی تنظیمات امنیتی گوشی، قفل صفحه، مجوز برنامه‌ها، به‌روزرسانی‌ها و پشتیبان‌گیری.</p><button class="btn small" onclick="showAudit('mobile')">شروع بررسی امنیت</button></article>
+    <article class="post"><div style="font-size:23px;color:var(--green)">◈</div><h3>Android Security Audit</h3><p>چک‌لیست امنیت اندروید شامل مجوزها، منابع نصب برنامه، محافظت دستگاه و به‌روزرسانی سیستم.</p><button class="btn small" onclick="showAudit('android')">شروع بررسی امنیت</button></article>
+    <article class="post"><div style="font-size:23px;color:var(--green)">▧</div><h3>iOS Security Audit</h3><p>بررسی تنظیمات Apple ID، احراز هویت دومرحله‌ای، مجوزها، Find My و نسخه سیستم‌عامل.</p><button class="btn small" onclick="showAudit('ios')">شروع بررسی امنیت</button></article>
+    <article class="post"><div style="font-size:23px;color:var(--green)">▤</div><h3>Windows Security Scanner</h3><p>راهنمای بررسی Windows Update، فایروال، آنتی‌ویروس، رمز عبور و برنامه‌های Startup.</p><button class="btn small" onclick="showAudit('windows')">شروع بررسی امنیت</button></article>
+    <article class="post"><div style="font-size:23px;color:var(--green)">⌘</div><h3>Network Security Audit</h3><p>چک‌لیست بررسی روتر و شبکه مجاز: رمز عبور مدیریت، رمزگذاری Wi-Fi، به‌روزرسانی Firmware و دستگاه‌های شناخته‌شده.</p><button class="btn small" onclick="showAudit('network')">شروع بررسی امنیت</button></article>
+   </div>
+   <div id="auditResult" class="post" style="display:none;margin-top:16px">
+    <div class="section-head"><h3 id="auditTitle">Security checklist</h3><button class="btn secondary small" onclick="document.getElementById('auditResult').style.display='none'">بستن</button></div>
+    <p id="auditIntro"></p><div id="auditChecks"></div>
+    <p class="footnote">این چک‌لیست آموزشی است و اسکن خودکار یا دسترسی به دستگاه انجام نمی‌دهد. نتیجه فقط پس از بررسی دستی شما ثبت می‌شود.</p>
+   </div>
+  </div>
+ </section>
+ <section class="page" id="settings">
+  <div class="panel"><div class="section-head"><div><h2>تنظیمات و دسترسی‌ها</h2><p>ابزارهای نسخه محلی</p></div></div>
+   <div class="post"><h3>حالت نمایش دستگاه</h3><p>حالت مناسب رابط را انتخاب کن. چیدمان همچنان با اندازه واقعی صفحه نیز سازگار می‌ماند.</p>
+    <div class="reaction-row">
+     <button class="btn small" id="desktopMode" onclick="setDeviceMode('desktop')">▣ Windows / Desktop</button>
+     <button class="btn small secondary" id="mobileMode" onclick="setDeviceMode('mobile')">▯ Mobile</button>
+     <button class="btn small secondary" onclick="setDeviceMode('auto')">Auto</button>
+    </div><p class="footnote" id="deviceModeLabel">حالت خودکار فعال است.</p>
+   </div>
+   <div class="post"><h3>وضعیت ذخیره‌سازی</h3><p>اطلاعات در LocalStorage مرورگر ذخیره می‌شود و بین دستگاه‌ها همگام نیست.</p><span class="pill">LOCAL STORAGE</span></div>
+   <div class="post"><h3>امنیت پنل مدیریت</h3><p>این فایل به‌تنهایی احراز هویت امن یا کنترل دسترسی سمت سرور فراهم نمی‌کند. برای انتشار عمومی باید به بک‌اند و احراز هویت واقعی متصل شود.</p></div>
+   <div class="post"><h3>خروجی پشتیبان</h3><p>از اطلاعات ثبت‌شده یک فایل JSON تهیه کنید.</p><button class="btn small" onclick="exportData()">دریافت پشتیبان JSON</button></div>
+   <div class="post"><h3>پاک‌سازی اطلاعات</h3><p>تمام ممبرها، پست‌ها و رویدادهای ذخیره‌شده در این مرورگر حذف می‌شوند.</p><button class="btn danger small" onclick="clearData()">حذف همه اطلاعات محلی</button></div>
+  </div>
+ </section>
+ <p class="footnote">HAKERSHO © <span id="year"></span> · نسخه تک‌فایلی HTML · بدون ارسال اطلاعات به سرور</p>
+</main>
+</div>
+<div class="modal" id="memberModal"><div class="modal-box"><div class="modal-title"><h2 id="memberModalTitle">افزودن ممبر</h2><button class="close" onclick="closeModal('memberModal')">×</button></div>
+<form id="memberForm"><input type="hidden" id="memberId"><div class="form-grid">
+ <div class="field"><label>نام کاربر *</label><input id="username" required placeholder="مثلاً ali_dev"></div>
+ <div class="field"><label>نام نمایشی</label><input id="displayName" placeholder="نام قابل نمایش"></div>
+ <div class="field"><label>پیام‌رسان</label><select id="messenger"><option>Telegram</option><option>Discord</option><option>WhatsApp</option><option>Signal</option><option>Instagram</option><option>Messenger</option><option>Skype</option><option>Other</option></select></div>
+ <div class="field"><label>آیدی یا Username</label><input id="handle" placeholder="@username"></div>
+ <div class="field"><label>لینک پروفایل</label><input id="profileLink" type="url" placeholder="https://..."></div>
+ <div class="field"><label>نقش کاربر</label><select id="role"><option>Member</option><option>Moderator</option><option>Admin</option><option>Owner</option></select></div>
+ <div class="field"><label>تاریخ عضویت</label><input id="joinDate" type="date"></div>
+ <div class="field"><label>دسته‌بندی</label><input id="category" placeholder="مثلاً Developer"></div>
+ <div class="field full"><label>توضیحات</label><textarea id="description" rows="3" placeholder="توضیحات اختیاری..."></textarea></div>
+ </div><button class="btn" type="submit">ذخیره اطلاعات</button> <button class="btn secondary" type="button" onclick="closeModal('memberModal')">انصراف</button></form></div></div>
+<div class="modal" id="postModal"><div class="modal-box"><div class="modal-title"><h2>ایجاد پست</h2><button class="close" onclick="closeModal('postModal')">×</button></div><form id="postForm"><div class="field"><label>عنوان پست *</label><input id="postTitle" required></div><div class="field"><label>متن پست</label><textarea id="postContent" rows="4"></textarea></div><button class="btn">ثبت پست</button></form></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const KEY='hakersho_local_v1';
+const messengers=['Telegram','Discord','WhatsApp','Signal','Instagram','Messenger','Skype','Other'];
+const reactions=['❤️','🔥','⚡','👑','💀','👍'];
+let db=load();
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{members:[],posts:[],views:[],activity:[]}}catch(e){return{members:[],posts:[],views:[],activity:[]}}}
+function save(){localStorage.setItem(KEY,JSON.stringify(db));renderAll()}
+function fa(n){return Number(n||0).toLocaleString('fa-IR')}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2300)}
+function log(action){db.activity.unshift({action,time:new Date().toISOString()});db.activity=db.activity.slice(0,30)}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.getElementById('pageTitle').textContent=({dashboard:'داشبورد مدیریتی',members:'مدیریت ممبرها',posts:'پست‌ها و واکنش‌ها',analytics:'تحلیل بازدیدها',cyber:'Cyber Operations',settings:'تنظیمات و دسترسی'})[id];}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function openMember(id=''){let m=db.members.find(x=>x.id===id)||{};document.getElementById('memberForm').reset();document.getElementById('memberId').value=m.id||'';['username','displayName','messenger','handle','profileLink','role','joinDate','category','description'].forEach(k=>{let el=document.getElementById(k);if(el)el.value=m[k]??(k==='messenger'?'Telegram':k==='role'?'Member':k==='joinDate'?new Date().toISOString().slice(0,10):'')});document.getElementById('memberModalTitle').textContent=id?'ویرایش ممبر':'افزودن ممبر';document.getElementById('memberModal').classList.add('show')}
+function closeModal(id){document.getElementById(id).classList.remove('show')}
+document.getElementById('memberForm').addEventListener('submit',e=>{e.preventDefault();let id=document.getElementById('memberId').value;let m={};['username','displayName','messenger','handle','profileLink','role','joinDate','category','description'].forEach(k=>m[k]=document.getElementById(k).value.trim());if(id){Object.assign(db.members.find(x=>x.id===id),m);log('ویرایش عضو: '+m.username)}else{m.id=crypto.randomUUID?crypto.randomUUID():String(Date.now());db.members.push(m);log('افزودن عضو: '+m.username)}save();closeModal('memberModal');toast('اطلاعات عضو ذخیره شد')});
+function deleteMember(id){let m=db.members.find(x=>x.id===id);if(!m||!confirm('این عضو حذف شود؟'))return;db.members=db.members.filter(x=>x.id!==id);log('حذف عضو: '+m.username);save();toast('عضو حذف شد')}
+function renderMembers(){let q=(document.getElementById('memberSearch')?.value||'').toLowerCase(),f=document.getElementById('messengerFilter')?.value||'';let rows=db.members.filter(m=>(!q||[m.username,m.displayName,m.handle].join(' ').toLowerCase().includes(q))&&(!f||m.messenger===f));document.getElementById('membersBody').innerHTML=rows.map(m=>`<tr><td>${esc(m.username)}</td><td>${esc(m.displayName||'—')}</td><td><span class="pill">${esc(m.messenger)}</span></td><td>${esc(m.handle||'—')}</td><td>${esc(m.role)}</td><td>${esc(m.joinDate||'—')}</td><td><button class="btn small secondary" onclick="openMember('${m.id}')">ویرایش</button> <button class="btn small danger" onclick="deleteMember('${m.id}')">حذف</button></td></tr>`).join('');document.getElementById('membersEmpty').style.display=rows.length?'none':'block'}
+function openPost(){document.getElementById('postForm').reset();document.getElementById('postModal').classList.add('show')}
+document.getElementById('postForm').addEventListener('submit',e=>{e.preventDefault();db.posts.unshift({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),title:document.getElementById('postTitle').value.trim(),content:document.getElementById('postContent').value.trim(),created:new Date().toISOString(),reactions:{}});log('ایجاد پست');save();closeModal('postModal');toast('پست ایجاد شد')});
+function addView(id){let visitor=localStorage.getItem('hakersho_visitor');if(!visitor){visitor=crypto.randomUUID?crypto.randomUUID():String(Math.random());localStorage.setItem('hakersho_visitor',visitor)}db.views.push({postId:id,visitor,date:new Date().toISOString()});log('ثبت بازدید برای یک پست');save();toast('بازدید محلی ثبت شد')}
+function react(id,emoji){let p=db.posts.find(x=>x.id===id);if(!p)return;p.reactions=p.reactions||{};p.reactions[emoji]=(p.reactions[emoji]||0)+1;log('ثبت واکنش '+emoji);save()}
+function removePost(id){if(!confirm('این پست حذف شود؟'))return;db.posts=db.posts.filter(p=>p.id!==id);log('حذف پست');save()}
+function renderPosts(){let el=document.getElementById('postsList');if(!db.posts.length){el.innerHTML='<div class="empty-state">هنوز پستی ایجاد نشده است.</div>';return}el.innerHTML=db.posts.map(p=>{let count=Object.values(p.reactions||{}).reduce((a,b)=>a+b,0),views=db.views.filter(v=>v.postId===p.id).length;return `<article class="post"><div class="section-head"><h3>${esc(p.title)}</h3><button class="btn danger small" onclick="removePost('${p.id}')">حذف</button></div><p>${esc(p.content||'بدون متن')}</p><div class="post-meta"><span>◉ ${fa(views)} بازدید</span><span>⚡ ${fa(count)} واکنش</span><span>${new Date(p.created).toLocaleDateString('fa-IR')}</span></div><div class="reaction-row" style="margin-top:12px"><button class="btn small secondary" onclick="addView('${p.id}')">ثبت بازدید آزمایشی</button>${reactions.map(r=>`<button class="reaction" onclick="react('${p.id}','${r}')">${r} ${fa(p.reactions?.[r]||0)}</button>`).join('')}</div></article>`}).join('')}
+function lastDays(n){let out=[];for(let i=n-1;i>=0;i--){let d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-i);out.push(d)}return out}
+function renderBars(id){let days=lastDays(7),values=days.map(d=>db.views.filter(v=>new Date(v.date).toDateString()===d.toDateString()).length),max=Math.max(1,...values);document.getElementById(id).innerHTML=days.map((d,i)=>`<div class="bar-col"><div class="bar" title="${values[i]} views" style="height:${Math.max(3,values[i]/max*125)}px"></div><small>${d.toLocaleDateString('fa-IR',{day:'numeric',month:'short'})}</small></div>`).join('')}
+function renderAll(){document.getElementById('statMembers').textContent=fa(db.members.length);document.getElementById('statViews').textContent=fa(db.views.length);document.getElementById('statPosts').textContent=fa(db.posts.length);document.getElementById('statReactions').textContent=fa(db.posts.reduce((a,p)=>a+Object.values(p.reactions||{}).reduce((x,y)=>x+y,0),0));let filter=document.getElementById('messengerFilter');if(filter){let old=filter.value;filter.innerHTML='<option value="">همه پیام‌رسان‌ها</option>'+messengers.map(m=>`<option>${m}</option>`).join('');filter.value=old}renderMembers();renderPosts();renderBars('dashBars');renderBars('analyticsBars');let counts=messengers.map(m=>[m,db.members.filter(x=>x.messenger===m).length]).filter(x=>x[1]);document.getElementById('messengerSummary').innerHTML=counts.length?counts.map(([m,c])=>`<div style="display:flex;justify-content:space-between;padding:9px 2px;border-bottom:1px solid #183021;font-size:12px"><span>${m}</span><b style="color:var(--green)">${fa(c)}</b></div>`).join(''):'<div class="empty">هنوز عضوی ثبت نشده است.</div>';let today=new Date().toDateString(),month=new Date().getMonth();document.getElementById('todayViews').textContent=fa(db.views.filter(v=>new Date(v.date).toDateString()===today).length);document.getElementById('monthViews').textContent=fa(db.views.filter(v=>new Date(v.date).getMonth()===month&&new Date(v.date).getFullYear()===new Date().getFullYear()).length);document.getElementById('uniqueViews').textContent=fa(new Set(db.views.map(v=>v.visitor)).size);document.getElementById('eventViews').textContent=fa(db.views.length);document.getElementById('recentActivity').innerHTML=db.activity.length?db.activity.slice(0,6).map(a=>`<div style="display:flex;justify-content:space-between;border-bottom:1px solid #183021;padding:9px 0;font-size:11px"><span>${esc(a.action)}</span><span class="muted">${new Date(a.time).toLocaleString('fa-IR')}</span></div>`).join(''):'هنوز فعالیتی ثبت نشده است.'}
+function exportData(){let blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='hakersho-backup.json';a.click();URL.revokeObjectURL(a.href)}
+function clearData(){if(!confirm('مطمئن هستید تمام اطلاعات محلی حذف شود؟'))return;db={members:[],posts:[],views:[],activity:[]};save();toast('اطلاعات محلی پاک شد')}
+
+const auditData={
+ messenger:{title:'Messenger Security Audit',intro:'برای حساب‌های خودت یا حساب‌هایی که اجازه بررسی آن‌ها را داری، این موارد را دستی بررسی کن.',items:['تأیید دومرحله‌ای فعال است.','نشست‌ها و دستگاه‌های متصل را بررسی و موارد ناشناس را خارج کرده‌ام.','ایمیل و شماره بازیابی به‌روز و متعلق به خودم است.','تنظیمات حریم خصوصی و درخواست پیام‌ها را بازبینی کرده‌ام.','کد ورود و رمز یک‌بارمصرف را با هیچ‌کس به اشتراک نمی‌گذارم.']},
+ mobile:{title:'Mobile Security Check',intro:'چک‌لیست پایه برای ایمن‌سازی گوشی شخصی.',items:['قفل صفحه امن و به‌روز تنظیم شده است.','سیستم‌عامل و برنامه‌ها به‌روز هستند.','مجوزهای برنامه‌ها را بازبینی کرده‌ام.','قابلیت پشتیبان‌گیری امن فعال است.','برنامه‌های ناشناس یا غیرضروری را بررسی کرده‌ام.']},
+ android:{title:'Android Security Audit',intro:'موارد زیر را در تنظیمات گوشی اندرویدی خود بررسی کن.',items:['Google Play Protect فعال است.','نصب برنامه از منابع ناشناس محدود شده است.','مجوزهای حساس برنامه‌ها بازبینی شده‌اند.','به‌روزرسانی امنیتی سیستم نصب شده است.','قفل صفحه و Find My Device تنظیم شده‌اند.']},
+ ios:{title:'iOS Security Audit',intro:'چک‌لیست امنیتی برای آیفون و آیپد شخصی.',items:['احراز هویت دومرحله‌ای Apple Account فعال است.','نسخه iOS به‌روز است.','مجوزهای Location، Photos و Microphone بازبینی شده‌اند.','Find My فعال است.','دستگاه‌ها و نشست‌های متصل به حساب بررسی شده‌اند.']},
+ windows:{title:'Windows Security Scanner',intro:'این چک‌لیست برای بررسی دستی رایانه ویندوزی خودت است.',items:['Windows Update اجرا و به‌روزرسانی شده است.','Microsoft Defender و Firewall فعال هستند.','برنامه‌های Startup بازبینی شده‌اند.','حساب‌های کاربری و سطح دسترسی آن‌ها بررسی شده‌اند.','پشتیبان‌گیری از فایل‌های مهم انجام می‌شود.']},
+ network:{title:'Network Security Audit',intro:'فقط شبکه و روتر خودت یا شبکه‌ای را بررسی کن که مجوز صریح داری.',items:['رمز عبور پیش‌فرض پنل روتر تغییر کرده است.','رمزگذاری Wi-Fi روی WPA2 یا WPA3 است.','Firmware روتر به‌روز است.','دستگاه‌های متصل را از پنل روتر بررسی کرده‌ام.','مدیریت از راه دور روتر در صورت عدم نیاز خاموش است.']}
+};
+function showAudit(key){
+ const a=auditData[key];if(!a)return;
+ document.getElementById('auditTitle').textContent=a.title;
+ document.getElementById('auditIntro').textContent=a.intro;
+ document.getElementById('auditChecks').innerHTML=a.items.map((item,i)=>`<label style="display:flex;align-items:center;gap:10px;padding:10px 4px;border-bottom:1px solid #183021;font-size:12px"><input type="checkbox" style="accent-color:#39ff88;width:16px;height:16px"> ${esc(item)}</label>`).join('');
+ document.getElementById('auditResult').style.display='block';
+ document.getElementById('auditResult').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function setDeviceMode(mode){
+ localStorage.setItem('hakersho_device_mode',mode);
+ applyDeviceMode();
+ const messages={auto:'حالت خودکار فعال شد.',mobile:'پیش‌نمایش موبایل فعال شد؛ منوی پایین صفحه تغییر کرد.',desktop:'حالت Windows / Desktop فعال شد.'};
+ toast(messages[mode]||'حالت نمایش تغییر کرد.');
+}
+function applyDeviceMode(){
+ const mode=localStorage.getItem('hakersho_device_mode')||'auto';
+ document.body.classList.remove('mode-mobile','mode-desktop');
+ if(mode==='mobile')document.body.classList.add('mode-mobile');
+ if(mode==='desktop')document.body.classList.add('mode-desktop');
+ const label={auto:'حالت خودکار فعال است.',mobile:'حالت Mobile فعال است.',desktop:'حالت Windows / Desktop فعال است.'};
+ const el=document.getElementById('deviceModeLabel');if(el)el.textContent=label[mode];
+ const d=document.getElementById('desktopMode'),m=document.getElementById('mobileMode');
+ if(d&&m){d.className='btn small '+(mode==='desktop'?'':'secondary');m.className='btn small '+(mode==='mobile'?'':'secondary')}
+}
+document.getElementById('year').textContent=new Date().getFullYear();applyDeviceMode();renderAll();
+
+</script>
+</body></html>
